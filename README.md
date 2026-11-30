@@ -1,4 +1,4 @@
-# PasskeyAccountDemo — 帳號密碼註冊時同步綁定生物識別
+# PasskeyAccountDemo for .Net / C# — 帳號密碼註冊時同步綁定生物識別
 
 ## 執行
 ```bash
